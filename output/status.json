@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03T11:49:50.955085+06:00",
-  "last_updated_unix": 1796276990,
-  "api_url": "https://pabbdyzone.shop/",
-  "app_version": "8,9",
+  "last_updated": "2026-12-04T12:31:14.423176+06:00",
+  "last_updated_unix": 1796365874,
+  "api_url": "https://playztv.space/",
+  "app_version": "8",
   "telegram": "https://t.me/playztv",
   "stats": {
     "total_events": 0,
@@ -12,7 +12,7 @@
   },
   "note": "Events only \u2014 no channels/categories included",
   "verification_rate": "0%",
-  "run_duration_seconds": 1.1,
+  "run_duration_seconds": 1.2,
   "raw_playlist_urls": {
     "hls_only_verified": "output/playztv_hls_only.m3u",
     "hls_only_all": "output/playztv_hls_all.m3u",
