@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T21:29:21.579014+06:00",
-  "last_updated_unix": 1796398161,
+  "last_updated": "2026-12-05T04:51:23.510314+06:00",
+  "last_updated_unix": 1796424683,
   "api_url": "https://playztv.space/",
   "app_version": "8",
   "telegram": "https://t.me/playztv",
@@ -12,7 +12,7 @@
   },
   "note": "Events only \u2014 no channels/categories included",
   "verification_rate": "0%",
-  "run_duration_seconds": 1.9,
+  "run_duration_seconds": 1.8,
   "raw_playlist_urls": {
     "hls_only_verified": "output/playztv_hls_only.m3u",
     "hls_only_all": "output/playztv_hls_all.m3u",
